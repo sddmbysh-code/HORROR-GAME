@@ -1,0 +1,7 @@
+{
+  "name": "specimen-zero-server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0", "three": "0.128.0" }
+}
