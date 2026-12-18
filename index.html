@@ -832,7 +832,7 @@ function buildMap(i) {
   const WC = W * CELL, HC = H * CELL;
   floor.scale.set(WC, HC, 1); floor.position.set(WC / 2, 0, HC / 2); ceil.scale.set(WC, HC, 1); ceil.position.set(WC / 2, WALL_H, HC / 2);
   buildStatic(); buildLandscape(); placeExit(); exitDoor.position.y = 1.6;
-  d.lights.forEach(([x, y], k) => { const f = flickerLights[k]; f.l.position.set(cc(x), WALL_H - 0.4, cc(y)); f.m.position.copy(f.l.position); f.m.position.y += 0.28; });
+  d.lights.slice(0, flickerLights.length).forEach(([x, y], k) => { const f = flickerLights[k]; f.l.position.set(cc(x), WALL_H - 0.4, cc(y)); f.m.position.copy(f.l.position); f.m.position.y += 0.28; });
 }
 
 /* ============================================================ Item */
